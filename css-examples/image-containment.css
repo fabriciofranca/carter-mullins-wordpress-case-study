@@ -1,0 +1,44 @@
+/* ============================================================
+   image-containment.css
+   ------------------------------------------------------------
+   Sanitised / reconstructed example based on the Carter Mullins
+   hero and Tour banner images (WordPress + Elementor + Astra).
+
+   PROBLEM
+   Large background and banner images could overflow their
+   sections or distort on some screen sizes.
+
+   SOLUTION
+   Use safe, responsive containment: cover backgrounds without
+   distortion and cap inline images to their container width.
+
+   RESULT
+   Images fill their space cleanly, stay sharp, and never cause
+   horizontal overflow.
+   ============================================================ */
+
+/* Full-bleed hero background image */
+.hero-section {
+  background-size: cover;      /* fill the area, cropping as needed */
+  background-position: center; /* keep the subject centred */
+  background-repeat: no-repeat;
+}
+
+/* Generic responsive image safety net */
+.responsive-img {
+  display: block;
+  max-width: 100%;   /* never wider than the container */
+  height: auto;      /* keep the aspect ratio */
+}
+
+/* Banner image wrapper (e.g. Tour page header) */
+.banner {
+  width: 100%;
+  overflow: hidden;  /* clip anything that would spill out */
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover; /* graceful cropping if a fixed height is set */
+}
