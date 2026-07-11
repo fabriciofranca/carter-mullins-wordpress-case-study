@@ -1,0 +1,34 @@
+# This is a documentation-only portfolio case study.
+# Never commit production WordPress files or any sensitive data.
+
+# WordPress core / content
+wp-admin/
+wp-includes/
+wp-content/
+wp-config.php
+*.php
+
+# Database & backups
+*.sql
+*.sql.gz
+*.zip
+*.tar
+*.tar.gz
+*-backup*
+backups/
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
