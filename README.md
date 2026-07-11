@@ -112,17 +112,33 @@ The hero text and buttons needed different spacing rules per breakpoint to stay 
 
 ## 9. Screenshots
 
-Screenshots are stored in [\`/screenshots\`](./screenshots). See the folder README for the capture list and captions.
+Screenshots of the public website are stored in [`/screenshots`](./screenshots). All captures are of publicly accessible pages only — no WordPress admin, usernames, analytics, licences or backend settings are shown.
 
-| View | File | Shows |
-|------|------|-------|
-| Homepage hero (desktop) | \`screenshots/01-home-hero-desktop.png\` | Hero, brand, CTAs, navigation |
-| Latest Release (desktop) | \`screenshots/02-latest-release-desktop.png\` | Streaming buttons, layout |
-| Tour page (desktop) | \`screenshots/03-tour-desktop.png\` | Event poster, show details |
-| Contact page (desktop) | \`screenshots/04-contact-desktop.png\` | Contact form |
-| Homepage (mobile) | \`screenshots/05-home-mobile.png\` | Responsive hero |
-| Navigation (mobile) | \`screenshots/06-nav-mobile.png\` | Mobile menu |
-| Responsive comparison | \`screenshots/07-responsive-comparison.png\` | Desktop vs mobile |
+### Homepage — hero (desktop)
+
+![Carter Mullins homepage hero on desktop](./screenshots/homepage-desktop.png)
+
+*Full-bleed hero image, brand wordmark, tagline and primary call-to-action buttons, with the main navigation and social icons.*
+
+### Latest Release (desktop)
+
+![Latest Release section on desktop](./screenshots/latest-release-desktop.png)
+
+*Two-column release section with streaming links (Spotify, YouTube, Apple Music) and a "Now Playing" card.*
+
+### Tour (desktop)
+
+![Tour page on desktop](./screenshots/tour-desktop.png)
+
+*Upcoming shows layout with the event poster and heading.*
+
+### Contact (desktop)
+
+![Contact page on desktop](./screenshots/contact-desktop.png)
+
+*Simple, accessible contact form (name, email, message). No submitted data or private information is shown.*
+
+> **Mobile captures:** Mobile/responsive screenshots are planned (homepage mobile, mobile navigation and a desktop-vs-mobile comparison). They will be added once captured on a mobile device or emulator. The responsive behaviour itself is documented in section 7 and demonstrated by the CSS in [`/css-examples`](./css-examples).
 
 ## 10. Custom CSS examples
 
