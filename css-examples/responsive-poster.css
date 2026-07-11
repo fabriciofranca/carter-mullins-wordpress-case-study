@@ -1,0 +1,42 @@
+/* ============================================================
+   responsive-poster.css
+   ------------------------------------------------------------
+   Sanitised / reconstructed example based on the Carter Mullins
+   Tour page (WordPress + Elementor + Astra).
+
+   PROBLEM
+   Tall event-poster images overflowed their column on small
+   screens, causing horizontal scrolling and cropped edges.
+
+   SOLUTION
+   Constrain the poster inside a centred, max-width wrapper and
+   let the image scale down responsively while keeping its ratio.
+
+   RESULT
+   Posters stay fully visible and centred from desktop down to
+   mobile, with no horizontal scroll.
+   ============================================================ */
+
+/* Wrapper that holds a single event poster */
+.event-poster {
+  max-width: 640px;      /* cap the poster width on large screens */
+  margin: 0 auto;        /* centre horizontally */
+  padding: 0 16px;       /* breathing room on narrow screens */
+}
+
+/* The poster image itself */
+.event-poster img {
+  display: block;
+  width: 100%;           /* fill the wrapper... */
+  max-width: 100%;       /* ...but never exceed it */
+  height: auto;          /* preserve aspect ratio */
+  border-radius: 8px;
+}
+
+/* Tighten spacing on smaller screens */
+@media (max-width: 768px) {
+  .event-poster {
+    max-width: 100%;
+    padding: 0 12px;
+  }
+}
