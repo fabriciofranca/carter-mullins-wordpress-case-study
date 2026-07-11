@@ -1,0 +1,46 @@
+/* ============================================================
+   desktop-layout-fix.css
+   ------------------------------------------------------------
+   Sanitised / reconstructed example based on the Carter Mullins
+   homepage hero and "Latest Release" section
+   (WordPress + Elementor + Astra).
+
+   PROBLEM
+   On wide desktop screens the hero content sat too high and the
+   two-column "Latest Release" layout felt cramped, with the
+   streaming buttons crowding the copy.
+
+   SOLUTION
+   Apply desktop-only spacing and a comfortable two-column gap,
+   scoped with a min-width media query so mobile is untouched.
+
+   RESULT
+   Balanced hero spacing on large screens and a clean, readable
+   two-column release section, without affecting smaller devices.
+   ============================================================ */
+
+/* Desktop and up only */
+@media (min-width: 1025px) {
+
+  /* Give the hero content vertical breathing room */
+  .hero-content {
+    padding-top: 96px;
+    padding-bottom: 96px;
+    max-width: 720px;   /* keep headline line-length readable */
+  }
+
+  /* Two-column "Latest Release": copy | now-playing card */
+  .latest-release {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;          /* space between the two columns */
+    align-items: center;
+  }
+
+  /* Space out the streaming buttons row */
+  .streaming-buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+  }
+}
